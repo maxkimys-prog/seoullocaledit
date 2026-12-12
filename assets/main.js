@@ -107,6 +107,12 @@
       excerpt: 'Subway, train and bus fares, the palace and its 11:00 performance, the 5.74km wall loop, archery, the fortress trolley, wang-galbi and the last train home.'
     },
     {
+      title: 'Hanbok in Seoul: renting it, wearing it, and where to shoot it',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/seoul-hanbok-rental-palace-photo-guide.html',
+      excerpt: 'Five rental shops and 2026 prices, the exact outfit that gets you into the palaces free, Bukchon visiting hours, winter layering and the courtyards that photograph best.'
+    },
+    {
       title: 'Seoul in winter: how the cold rewrites the day',
       category: 'Seasons & Winter',
       url: 'articles/seoul-winter-guide-december-february.html',
