@@ -119,6 +119,12 @@
       excerpt: 'Seat first, pay at the kiosk, collect with a buzzer, clear your tray: the five-step sequence, the one-drink rule, americano prices from ₩1,500 to ₩9,000, hanok cafés in Ikseon-dong, bakeries and Insadong tea houses.'
     },
     {
+      title: 'Money in Korea: cards, cash, ATMs and the tax refund',
+      category: 'Travel Essentials',
+      url: 'articles/korea-money-cards-atms-tax-refund-guide.html',
+      excerpt: 'Foreign cards and the terminals that refuse them, the airport exchange rate against a city bank, Global ATM fees, T-money, Climate Card, WOWPASS, NAMANE, and the ₩15,000 / ₩1,000,000 / ₩5,000,000 rules behind the VAT refund.'
+    },
+    {
       title: 'Seoul in winter: how the cold rewrites the day',
       category: 'Seasons & Winter',
       url: 'articles/seoul-winter-guide-december-february.html',
