@@ -113,6 +113,12 @@
       excerpt: 'Five rental shops and 2026 prices, the exact outfit that gets you into the palaces free, Bukchon visiting hours, winter layering and the courtyards that photograph best.'
     },
     {
+      title: 'Seoul’s café culture: how a Korean café actually works',
+      category: 'Local Eats',
+      url: 'articles/seoul-cafe-culture-guide.html',
+      excerpt: 'Seat first, pay at the kiosk, collect with a buzzer, clear your tray: the five-step sequence, the one-drink rule, americano prices from ₩1,500 to ₩9,000, hanok cafés in Ikseon-dong, bakeries and Insadong tea houses.'
+    },
+    {
       title: 'Seoul in winter: how the cold rewrites the day',
       category: 'Seasons & Winter',
       url: 'articles/seoul-winter-guide-december-february.html',
