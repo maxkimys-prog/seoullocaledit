@@ -125,6 +125,12 @@
       excerpt: 'Foreign cards and the terminals that refuse them, the airport exchange rate against a city bank, Global ATM fees, T-money, Climate Card, WOWPASS, NAMANE, and the ₩15,000 / ₩1,000,000 / ₩5,000,000 rules behind the VAT refund.'
     },
     {
+      title: 'Jamsil, Seokchon Lake and Gangnam: Seoul’s southeast in a day',
+      category: 'Neighborhoods',
+      url: 'articles/jamsil-seokchon-lake-gangnam-day-guide.html',
+      excerpt: 'A lake that was the Han River until 1971, Baekje tombs under the 555m Lotte World Tower, Seoul Sky prices and sunset timing, Lotte World in winter, the free temple across from COEX, Starfield Library, K-Star Road, the Gangnam underground mall and lamb skewers in Bangi-dong.'
+    },
+    {
       title: 'Seoul in winter: how the cold rewrites the day',
       category: 'Seasons & Winter',
       url: 'articles/seoul-winter-guide-december-february.html',
