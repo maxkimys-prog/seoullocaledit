@@ -79,17 +79,17 @@
   <div class="wrap site-head__inner">
     <a class="logo" href="index.html" aria-label="Seoul and Beyond, home"><span class="logo__word">Seoul <em>&amp;</em> Beyond</span><span class="logo__sub">The local edit</span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="articles/first-time-seoul-kpop-kdrama-itinerary.html">K-Pop &amp; K-Drama</a>
-      <a href="articles/seoul-street-food-local-markets-guide.html">Local Eats</a>
-      <a href="articles/korea-transport-tmoney-ktx-apps-2026.html">Travel Essentials</a>
-      <a href="articles/seoul-neighborhoods-where-to-stay.html">Neighborhoods</a>
-      <a href="articles/olive-young-must-buys-and-tax-refund.html">Beauty &amp; Shopping</a>
+      <a href="index.html?cat=kpop#notes">K-Pop &amp; K-Drama</a>
+      <a href="index.html?cat=eats#notes">Local Eats</a>
+      <a href="index.html?cat=transport#notes">Travel Essentials</a>
+      <a href="index.html?cat=neighborhoods#notes">Neighborhoods</a>
+      <a href="index.html?cat=beauty#notes">Beauty &amp; Shopping</a>
     </nav>
     <div class="head-actions">
       <button class="icon-btn" type="button" data-search-open aria-label="Search guides">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
       </button>
-      <a class="btn btn--sm" href="#newsletter">Subscribe</a>
+      <a class="btn btn--sm" href="index.html#notes">All Guides</a>
       <button class="menu-btn" type="button" data-menu-open aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel">
         <span></span><span></span>
       </button>
@@ -223,7 +223,7 @@
           <h2>Read before you <em>land.</em></h2>
           <p>Long enough to be useful, short enough to finish on the airport train.</p>
         </div>
-        <a class="section-link" href="#newsletter">Get the next issue
+        <a class="section-link" href="#guides">Browse by topic
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -234,7 +234,7 @@
         <button class="tab" type="button" data-filter="eats" role="tab" aria-selected="false">Local Eats</button>
         <button class="tab" type="button" data-filter="transport" role="tab" aria-selected="false">Travel Essentials</button>
         <button class="tab" type="button" data-filter="neighborhoods" role="tab" aria-selected="false">Neighborhoods</button>
-        <button class="tab" type="button" data-filter="beauty" role="tab" aria-selected="false">Beauty</button>
+        <button class="tab" type="button" data-filter="beauty" role="tab" aria-selected="false">Beauty &amp; Shopping</button>
       </div>
 
       <div class="notes-grid" id="notesGrid">
@@ -346,7 +346,7 @@
           </a>
         </article>
 
-        <article class="note-card reveal" data-delay="2" data-category="beauty">
+        <article class="note-card reveal" data-delay="2" data-category="transport">
           <a href="articles/seoul-winter-guide-december-february.html">
             <div class="note-card__media">
               <img src="images/seoul-winter-gwanghwamun-guards.webp" alt="Royal guards standing in falling snow in the stone archway of Gwanghwamun" width="1600" height="1067" loading="lazy">
@@ -354,7 +354,7 @@
             </div>
             <h3>Seoul in winter: how the cold rewrites the day</h3>
             <p>The thousand-won ice rink at Seoul Plaza, the lantern festival, palaces open until nine, jjimjilbang prices and what a snow day does to the city.</p>
-            <span class="meta">13 min read · Seasons &amp; Winter</span>
+            <span class="meta">13 min read · Travel Essentials</span>
           </a>
         </article>
 
@@ -482,35 +482,33 @@
   </section>
 
   <!-- Newsletter -->
-  <section class="section newsletter" id="newsletter">
-    <div class="wrap newsletter__grid">
-      <div class="reveal">
-        <span class="eyebrow">The Sunday Edit</span>
-        <h2>One email. <em>No noise.</em></h2>
-        <p>A short letter every other Sunday: one neighborhood worth your afternoon, one thing that changed in Seoul, and a market stall we can’t stop thinking about. Free, and you can leave whenever you like.</p>
-        <form class="newsletter__form" data-newsletter novalidate>
-          <div class="field-row">
-            <label class="visually-hidden" for="nl-email">Your email address</label>
-            <input id="nl-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-            <button type="submit">Subscribe
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <p class="form-note">No spam, no selling your address. Unsubscribe in one click.</p>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+<section class="section explore" id="explore">
+  <div class="wrap explore__grid">
+    <div class="reveal">
+      <span class="eyebrow">Browse by topic</span>
+      <h2>Fifteen guides, <em>five ways in.</em></h2>
+      <p>Everything we publish lives on one page, filed under the question you are asking. Choose a topic and the list filters itself — no sign-up, no email required.</p>
+      <div class="explore__topics">
+        <a class="explore__topic" href="index.html?cat=kpop#notes"><span>01</span>K-Pop &amp; K-Drama</a>
+        <a class="explore__topic" href="index.html?cat=eats#notes"><span>02</span>Local Eats</a>
+        <a class="explore__topic" href="index.html?cat=transport#notes"><span>03</span>Travel Essentials</a>
+        <a class="explore__topic" href="index.html?cat=neighborhoods#notes"><span>04</span>Neighborhoods</a>
+        <a class="explore__topic" href="index.html?cat=beauty#notes"><span>05</span>Beauty &amp; Shopping</a>
       </div>
-      <aside class="newsletter__card reveal" data-delay="1">
-        <span class="eyebrow">In the next letter</span>
-        <h3>What we’re working on now</h3>
-        <ul class="newsletter__list">
-          <li><span>01</span>Busan in two days, without the Haeundae crowd</li>
-          <li><span>02</span>The 2026 café map of Seongsu, tested</li>
-          <li><span>03</span>Korea’s new e-Arrival card, explained in plain English</li>
-        </ul>
-      </aside>
+      <a class="btn btn--ghost explore__all" href="index.html#notes">Browse all 15 guides <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
-  </section>
+    <aside class="explore__card reveal" data-delay="1">
+      <span class="eyebrow">Latest guides</span>
+      <h3>Newest in the field notes</h3>
+      <ul class="explore__list">
+        <li><span>01</span><a href="articles/seoul-shopping-department-stores-arcades-daiso.html">Seoul shopping beyond Olive Young</a></li>
+        <li><span>02</span><a href="articles/jamsil-seokchon-lake-gangnam-day-guide.html">Jamsil, Seokchon Lake and Gangnam in a day</a></li>
+        <li><span>03</span><a href="articles/korea-money-cards-atms-tax-refund-guide.html">Money in Korea: cards, ATMs and tax refunds</a></li>
+      </ul>
+      <a class="section-link" href="index.html#notes">All 15 guides <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </aside>
+  </div>
+</section>
 
 </main>
 
@@ -600,11 +598,11 @@
       </button>
     </div>
     <nav aria-label="Mobile sections">
-      <a href="articles/first-time-seoul-kpop-kdrama-itinerary.html">K-Pop &amp; K-Drama <span>01</span></a>
-      <a href="articles/seoul-street-food-local-markets-guide.html">Local Eats <span>02</span></a>
-      <a href="articles/korea-transport-tmoney-ktx-apps-2026.html">Travel Essentials <span>03</span></a>
-      <a href="articles/seoul-neighborhoods-where-to-stay.html">Neighborhoods <span>04</span></a>
-      <a href="articles/olive-young-must-buys-and-tax-refund.html">Beauty &amp; Shopping <span>05</span></a>
+      <a href="index.html?cat=kpop#notes">K-Pop &amp; K-Drama <span>01</span></a>
+      <a href="index.html?cat=eats#notes">Local Eats <span>02</span></a>
+      <a href="index.html?cat=transport#notes">Travel Essentials <span>03</span></a>
+      <a href="index.html?cat=neighborhoods#notes">Neighborhoods <span>04</span></a>
+      <a href="index.html?cat=beauty#notes">Beauty &amp; Shopping <span>05</span></a>
       <a href="about.html">About <span>06</span></a>
     </nav>
     <div class="menu-panel__foot">

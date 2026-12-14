@@ -274,59 +274,105 @@
     renderResults('');
   }
 
-  /* ---------- Homepage category filter ---------- */
-  var tabs = document.querySelectorAll('.tab[data-filter]');
+  /* ---------- Category filter: tabs, ?cat= links and the header menu ---------- */
+  var FILTERS = ['all', 'kpop', 'eats', 'transport', 'neighborhoods', 'beauty'];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-filter]'));
+  var notesGrid = document.getElementById('notesGrid');
   var noteCards = Array.prototype.slice.call(document.querySelectorAll('#notesGrid [data-category]'));
-  if (tabs.length) {
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var filter = tab.getAttribute('data-filter');
-        tabs.forEach(function (t) {
-          t.classList.toggle('is-active', t === tab);
-          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
-        });
-        var shown = 0;
-        noteCards.forEach(function (card) {
-          var match = filter === 'all' || card.getAttribute('data-category') === filter;
-          card.hidden = !match;
-          if (match) shown++;
-        });
-        var grid = document.getElementById('notesGrid');
-        var empty = grid && grid.querySelector('.empty-state');
-        if (!shown && grid) {
-          if (!empty) {
-            empty = document.createElement('p');
-            empty.className = 'empty-state';
-            empty.textContent = 'No guides in this section yet — the next issue is in the works.';
-            grid.appendChild(empty);
-          }
-        } else if (empty && empty.parentNode) {
-          empty.parentNode.removeChild(empty);
-        }
-      });
-    });
+  var notesSection = document.getElementById('notes');
+
+  function samePage(pathname) {
+    var norm = function (p) {
+      p = String(p || '').replace(/\/index\.html$/, '/');
+      return p === '' ? '/' : p;
+    };
+    return norm(pathname) === norm(window.location.pathname);
   }
 
-  /* ---------- Newsletter (front-end demo) ---------- */
-  document.querySelectorAll('[data-newsletter]').forEach(function (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var input = form.querySelector('input[type="email"]');
-      var status = form.querySelector('.form-status');
-      if (!input || !status) return;
-      var value = input.value.trim();
-      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value);
-      if (!valid) {
-        status.textContent = 'That address looks incomplete — mind checking it?';
-        status.classList.add('is-error');
-        input.focus();
+  function setFilter(filter, updateUrl) {
+    if (FILTERS.indexOf(filter) === -1) filter = 'all';
+    if (!tabs.length) return;
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-filter') === filter;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    var shown = 0;
+    noteCards.forEach(function (card) {
+      var match = filter === 'all' || card.getAttribute('data-category') === filter;
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    if (notesGrid) {
+      var empty = notesGrid.querySelector('.empty-state');
+      if (!shown) {
+        if (!empty) {
+          empty = document.createElement('p');
+          empty.className = 'empty-state';
+          empty.textContent = 'No guides in this section yet — the next issue is in the works.';
+          notesGrid.appendChild(empty);
+        }
+      } else if (empty && empty.parentNode) {
+        empty.parentNode.removeChild(empty);
+      }
+    }
+    if (updateUrl && window.history && history.replaceState) {
+      var url = window.location.pathname +
+        (filter === 'all' ? '' : '?cat=' + filter) + (window.location.hash || '');
+      try { history.replaceState(null, '', url); } catch (e) {}
+    }
+  }
+
+  function scrollToNotes() {
+    if (!notesSection) return;
+    var offset = notesSection.getBoundingClientRect().top + window.pageYOffset -
+      (head ? head.offsetHeight : 0) - 10;
+    window.scrollTo({ top: Math.max(0, offset), behavior: 'smooth' });
+  }
+
+  if (tabs.length) {
+    var initialCat = '';
+    try {
+      initialCat = (new URLSearchParams(window.location.search).get('cat') || '').toLowerCase();
+    } catch (e) {
+      initialCat = '';
+    }
+    if (initialCat) setFilter(initialCat, false);
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        setFilter(tab.getAttribute('data-filter'), true);
+      });
+    });
+
+    /* Header and mobile-menu topic links point at index.html?cat=…#notes.
+       On the homepage, switch the filter in place instead of reloading. */
+    document.addEventListener('click', function (e) {
+      var node = e.target;
+      while (node && node !== document && node.tagName !== 'A') node = node.parentNode;
+      if (!node || node.tagName !== 'A') return;
+      var href = node.getAttribute('href') || '';
+      if (href.indexOf('cat=') === -1) return;
+      var url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (err) {
         return;
       }
-      status.classList.remove('is-error');
-      status.textContent = 'You’re on the list. The next letter lands on a Sunday.';
-      form.reset();
+      if (!samePage(url.pathname)) return;
+      var cat = (url.searchParams.get('cat') || '').toLowerCase();
+      if (!cat) return;
+      e.preventDefault();
+      closeAll();
+      setFilter(cat, false);
+      if (url.hash === '#notes' || !url.hash) scrollToNotes();
+      if (window.history && history.replaceState) {
+        try {
+          history.replaceState(null, '', window.location.pathname + '?cat=' + cat + '#notes');
+        } catch (err2) {}
+      }
     });
-  });
+  }
 
   /* ---------- Reading progress ---------- */
   var progress = document.querySelector('.progress');
