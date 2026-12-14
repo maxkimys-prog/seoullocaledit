@@ -909,7 +909,17 @@ li { list-style: none; }
 .explore__topic span { font-family: var(--serif); font-size: 10px; color: var(--red); }
 .explore__topic:hover { background: var(--ink); border-color: var(--ink); color: var(--cream); }
 .explore__topic:hover span { color: var(--gold); }
-.explore__all { margin-top: 30px; }
+.explore__all { margin-top: 30px; white-space: nowrap; }
+.explore__all svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.6;
+  transition: transform 0.3s var(--ease);
+}
+.explore__all:hover svg { transform: translateX(4px); }
 .explore__card .section-link { margin-top: 24px; }
 
 /* Ad slots --------------------------------------------------------------- */
