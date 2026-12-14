@@ -137,6 +137,12 @@
       excerpt: 'December to February temperatures and sunset times, the 1,000-won Seoul Plaza rink, the lantern festival and Christmas markets, palace winter hours, jjimjilbangs and street-food prices.'
     },
     {
+      title: 'Seoul shopping beyond Olive Young: department stores, arcades, Daiso and duty free',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-shopping-department-stores-arcades-daiso.html',
+      excerpt: 'Lotte, Shinsegae and The Hyundai Seoul with 2026 hours, Goto Mall and the Gangnam arcade, Daiso’s six price tiers, Korean pharmacies, duty free and the $800 allowance, Dongdaemun’s retail and wholesale clocks, Namdaemun’s Sunday, Insadong, EMS and the VAT refund.'
+    },
+    {
       title: 'Olive Young must-buys, pharmacy staples and the instant tax refund',
       category: 'Beauty & Shopping',
       url: 'articles/olive-young-must-buys-and-tax-refund.html',
