@@ -149,6 +149,12 @@
       excerpt: 'A realistic shopping list, Korean pharmacy phrases and the VAT refund rules.'
     },
     {
+      title: 'The Han River, park by park: how Seoul actually uses its riverbank',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/seoul-han-river-parks-guide.html',
+      excerpt: 'Eleven parks, not one: Banpo and the Moonlight Rainbow Fountain timetable, Jamsu Bridge without cars, Mangwon and Seoul Battleship Park, Yeouido’s lawn and fireworks, Nodeul Island, the Hangang Bus and the cruises, Ddareungi passes, delivery zones, park fines and what stays open in winter.'
+    },
+    {
       title: 'Where to stay in Seoul: five neighborhoods, honestly compared',
       category: 'Neighborhoods',
       url: 'articles/seoul-neighborhoods-where-to-stay.html',
