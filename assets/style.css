@@ -1713,8 +1713,6 @@ body.is-locked { overflow: hidden; }
   .hero h1 { font-size: 42px; }
   .hero__actions .btn { width: 100%; }
   .ess-grid { grid-template-columns: 1fr; }
-  .field-row { flex-wrap: wrap; }
-  .field-row button { padding-top: 12px; }
   .ticker__label { display: none; }
 }
 
