@@ -149,6 +149,12 @@
       excerpt: 'A realistic shopping list, Korean pharmacy phrases and the VAT refund rules.'
     },
     {
+      title: 'Bunsik, gukbap and the ₩10,000 lunch: how Seoul eats on a normal day',
+      category: 'Local Eats',
+      url: 'articles/seoul-cheap-eats-bunsik-gukbap-baekban.html',
+      excerpt: 'The bunsik counter and the ₩3,923 kimbap roll, the 24-hour kimbap shop, gukbap and seolleongtang at ₩10,000, baekban at ₩8,846 with free side-dish refills, the government’s cheap-price restaurant registry, the 12:00 lunch rush, eating alone, no tipping, and six things to say at the counter.'
+    },
+    {
       title: 'The Han River, park by park: how Seoul actually uses its riverbank',
       category: 'K-Pop & K-Drama',
       url: 'articles/seoul-han-river-parks-guide.html',
