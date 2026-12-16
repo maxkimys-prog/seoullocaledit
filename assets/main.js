@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korea on your phone: eSIM, maps, taxis, delivery and the phone-number wall',
+      category: 'Travel Essentials',
+      url: 'articles/korea-on-your-phone-esim-maps-taxis-delivery-guide.html',
+      excerpt: 'eSIM prices from SK Telecom, KT and LG U+ and when a 010 number helps, Naver Map and KakaoMap in English, k.ride, Kakao T, Uber and TABA, Baemin guest orders, Shuttle and Creatrip delivery, CatchTable Global, Papago, the 1330 helpline, public Wi-Fi, and the Korean identity verification a visitor SIM cannot pass.'
+    },
+    {
       title: 'A 3-day Seoul itinerary for K-pop and K-drama fans',
       category: 'K-Pop & K-Drama',
       url: 'articles/first-time-seoul-kpop-kdrama-itinerary.html',
