@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Namsan and Namsangol: a half-day in central Seoul that ends after dark',
+      category: 'Neighborhoods',
+      url: 'articles/namsan-namsangol-central-seoul-half-day-route.html',
+      excerpt: 'Namsangol Hanok Village and its five relocated houses, the Hanyangdoseong wall and Baekbeom Square, N Seoul Tower at sunset and its 2027 renovation, the cable car to Myeongdong Cathedral and kalguksu, and the Cheonggyecheon lanterns — with winter hours, fares and closures.'
+    },
+    {
       title: 'Korea on your phone: eSIM, maps, taxis, delivery and the phone-number wall',
       category: 'Travel Essentials',
       url: 'articles/korea-on-your-phone-esim-maps-taxis-delivery-guide.html',
