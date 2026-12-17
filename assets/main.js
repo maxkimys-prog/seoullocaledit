@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'What to take home from Seoul: souvenirs that survive the trip',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-souvenirs-crafts-food-gifts-packing-guide.html',
+      excerpt: 'Insadong craft shops and the prices on the label, the National Museum of Korea MU:DS shops, Gyeongdong Market for ginseng, dried fish and herbs, the 15,000-won tax refund, and the 100 ml carry-on and customs rules that decide what actually gets home.'
+    },
+    {
       title: 'Namsan and Namsangol: a half-day in central Seoul that ends after dark',
       category: 'Neighborhoods',
       url: 'articles/namsan-namsangol-central-seoul-half-day-route.html',
