@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'The National Museum of Korea: the real objects behind the K-dramas',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/national-museum-korea-yongsan-guide.html',
+      excerpt: 'Free entry and Wednesday and Saturday nights at the National Museum in Yongsan, the two national-treasure pensive bodhisattvas in the Room of Quiet Contemplation, which galleries are closed until March 2027, the winter exhibitions, the War Memorial, the closed Hangeul Museum, and the parks and river walk around them.'
+    },
+    {
       title: 'What to take home from Seoul: souvenirs that survive the trip',
       category: 'Beauty & Shopping',
       url: 'articles/seoul-souvenirs-crafts-food-gifts-packing-guide.html',
