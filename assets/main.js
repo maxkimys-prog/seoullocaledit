@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Temple food in Seoul: the five vegetables it leaves out, and where to try it',
+      category: 'Local Eats',
+      url: 'articles/seoul-temple-food-vegan-guide.html',
+      excerpt: 'Korean temple food explained: no meat, fish, egg, dairy or five pungent vegetables, no fish sauce or MSG. Balwoo Gongyang, Sanchon, Maji, Aseungji, Osegyehyang and Vegan Kitchen with 2026 hours and prices, the four bowls of balwoo gongyang, Jogyesa, Jingwansa and Gilsangsa temple-stay kitchens, and how to order vegan food without anchovy stock.'
+    },
+    {
       title: 'The National Museum of Korea: the real objects behind the K-dramas',
       category: 'K-Pop & K-Drama',
       url: 'articles/national-museum-korea-yongsan-guide.html',
