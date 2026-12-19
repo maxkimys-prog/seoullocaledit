@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Beyond Seoul: KTX, express buses and four cities you can do in a day',
+      category: 'Travel Essentials',
+      url: 'articles/beyond-seoul-ktx-express-bus-day-trips.html',
+      excerpt: 'The KTX and express bus network after the 2026 changes: Seoul\u2019s four stations, booking on korail.com and KORAIL+ with a foreign card, the two-month ticket window, fares to Gangneung, Jeonju, Gyeongju and Busan, luggage and refund rules, the KOBUS payment trap, and four day trips by train or bus.'
+    },
+    {
       title: 'Temple food in Seoul: the five vegetables it leaves out, and where to try it',
       category: 'Local Eats',
       url: 'articles/seoul-temple-food-vegan-guide.html',
