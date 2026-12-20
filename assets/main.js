@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Bukchon, Samcheong-dong and Seochon: one day across Seoul\u2019s hanok belt',
+      category: 'Neighborhoods',
+      url: 'articles/bukchon-samcheong-seochon-hanok-day-guide.html',
+      excerpt: 'Walking Seoul\u2019s hanok belt in 2026: Bukchon\u2019s Red Zone visiting hours (10:00\u201317:00) and the 100,000-won fine, Gyeongbokgung and Changdeokgung winter hours and closed days, Samcheong-dong\u2019s free galleries and MMCA, the closed Cheong Wa Dae and open Sarangchae, Seochon\u2019s writers\u2019 houses, Tongin Market\u2019s yeopjeon lunchbox, and the Inwangsan ridge at dusk.'
+    },
+    {
       title: 'Beyond Seoul: KTX, express buses and four cities you can do in a day',
       category: 'Travel Essentials',
       url: 'articles/beyond-seoul-ktx-express-bus-day-trips.html',
