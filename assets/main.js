@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seongsu-dong and Seoul Forest: K-beauty flagships, pop-ups and a day in the park',
+      category: 'Beauty & Shopping',
+      url: 'articles/seongsu-dong-seoul-forest-kbeauty-shopping-guide.html',
+      excerpt: 'A day in Seongsu-dong and Seoul Forest in 2026: Olive Young N Seongsu\u2019s floors and hours, Amore Seongsu\u2019s closure until late January 2027, the Dior, Tamburins and Musinsa flagships, the park\u2019s winter timetable, the Seongsu overpass at sunset, and the instant tax refund rules.'
+    },
+    {
       title: 'Bukchon, Samcheong-dong and Seochon: one day across Seoul\u2019s hanok belt',
       category: 'Neighborhoods',
       url: 'articles/bukchon-samcheong-seochon-hanok-day-guide.html',
