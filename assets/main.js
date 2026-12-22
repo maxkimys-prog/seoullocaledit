@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Changgyeonggung, Jongmyo and Seosulla-gil: Seoul\u2019s quieter royal loop',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/changgyeonggung-jongmyo-seosulla-gil-guide.html',
+      excerpt: 'A winter 2026 loop through Changgyeonggung, Jongmyo and Seosulla-gil: the palace\u2019s 21:00 closing and the Daeonsil glasshouse\u2019s winter hours, Jongmyo\u2019s reopened Jeongjeon and timed tours, the Monday\u2013Tuesday closing trap, the Yulgok-ro wall-path gate, routes, costs and mistakes.'
+    },
+    {
       title: 'Seongsu-dong and Seoul Forest: K-beauty flagships, pop-ups and a day in the park',
       category: 'Beauty & Shopping',
       url: 'articles/seongsu-dong-seoul-forest-kbeauty-shopping-guide.html',
